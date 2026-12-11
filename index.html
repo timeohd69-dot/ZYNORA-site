@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ZYNORA — site officiel du projet communautaire. Informations et liens utiles.">
+  <meta name="theme-color" content="#070711">
+  <title>ZYNORA — Site officiel</title>
+  <style>
+    :root{--bg:#070711;--panel:#111322;--text:#f5f5ff;--muted:#a9abc3;--cyan:#37e6e9;--pink:#e84dcb}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 50% 0%,#20214a 0,#090914 45%,var(--bg) 75%);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+    a{color:inherit}.wrap{width:min(1080px,92%);margin:auto}
+    header{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+    .brand{font-weight:900;letter-spacing:.22em;font-size:1.15rem}
+    nav{display:flex;gap:22px}nav a{text-decoration:none;color:var(--muted);font-size:.92rem}nav a:hover{color:white}
+    .hero{text-align:center;padding:56px 0 74px}
+    .logo{width:min(270px,65vw);aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 0 35px #39e6e955,0 0 75px #e84dcb33}
+    h1{font-size:clamp(3rem,10vw,6.3rem);letter-spacing:.16em;margin:28px 0 8px;text-shadow:0 0 28px #5feaff55}
+    .tag{color:var(--muted);font-size:clamp(1rem,2.4vw,1.25rem);max-width:620px;margin:0 auto 28px;line-height:1.7}
+    .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:13px 20px;border-radius:999px;text-decoration:none;font-weight:750;border:1px solid #ffffff30;background:linear-gradient(100deg,#27dfe0,#c34dd7);color:#090914}
+    .btn.secondary{background:#ffffff0b;color:var(--text)}
+    section{padding:28px 0 54px}.panel{background:linear-gradient(145deg,#17182bdf,#0d0e19eF);border:1px solid #ffffff18;border-radius:22px;padding:clamp(22px,5vw,38px);box-shadow:0 18px 60px #0005}
+    h2{font-size:1.7rem;margin:0 0 14px}p{color:var(--muted);line-height:1.75;margin:0}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .field{margin-top:20px;padding:15px 16px;border-radius:13px;background:#070812;border:1px solid #ffffff16}
+    .field small{display:block;color:#9da1bd;margin-bottom:7px}.field strong{overflow-wrap:anywhere}
+    .notice{font-size:.85rem;margin-top:18px;color:#aeb1c8}
+    footer{text-align:center;padding:32px 0 45px;color:#777b99;font-size:.83rem}
+    @media(max-width:650px){nav{gap:12px}nav a{font-size:.8rem}.grid{grid-template-columns:1fr}.hero{padding-top:36px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">ZYNORA</div>
+      <nav aria-label="Navigation">
+        <a href="#about">À propos</a><a href="#token">Token</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <img class="logo" src="zynora-logo.jpg" alt="Logo ZYNORA : étoile lumineuse entourée d'un halo cyan et rose">
+        <h1>ZYNORA</h1>
+        <div class="tag">Un projet crypto communautaire sur Solana.</div>
+        <div class="actions">
+          <a class="btn" href="#token">Découvrir le token</a>
+          <a class="btn secondary" href="#about">À propos du projet</a>
+        </div>
+      </div>
+
+      <section id="about">
+        <div class="panel">
+          <h2>À propos de ZYNORA</h2>
+          <p>ZYNORA est un projet communautaire. Cette page présente son identité et rassemble les informations officielles du projet. Les informations techniques et les liens seront ajoutés lorsqu'ils auront été vérifiés.</p>
+        </div>
+      </section>
+
+      <section id="token">
+        <div class="panel">
+          <h2>Informations du token</h2>
+          <div class="grid">
+            <div class="field"><small>Blockchain</small><strong>Solana</strong></div>
+            <div class="field"><small>Nom</small><strong>ZYNORA</strong></div>
+            <div class="field"><small>Symbole (ticker)</small><strong>À compléter</strong></div>
+            <div class="field"><small>Adresse du contrat (mint)</small><strong>À compléter après vérification</strong></div>
+          </div>
+          <p class="notice">N'utilise que l'adresse officielle du contrat. Ne partage jamais ta phrase secrète ou tes clés privées.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>© <span id="year"></span> ZYNORA · Site informatif du projet.<br>
+      Les cryptomonnaies sont risquées et leur valeur peut varier fortement. Ce site ne constitue pas un conseil financier.
+    </footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
